@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7faf7">
+  <meta name="description" content="Nagaraja Hegde — Engineer at Applogic Networks and founder at Nomilabs.">
+  <title>Nagaraja Hegde — Engineer and Founder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT@9..144,500;9..144,650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Homepage"><span aria-hidden="true" class="brand-mark">✳</span><span>Nagaraja<br>Hegde<span class="dot">.</span></span></a>
+    <nav aria-label="Main navigation" class="desktop-nav">
+      <a href="#about">About</a><a href="#projects">Projects</a>
+    </nav>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu"><span>Menu</span><i aria-hidden="true"></i></button>
+    <nav class="menu" id="menu" aria-label="Quick navigation" hidden>
+      <a href="#home">Hello<span>Back to the beginning</span></a>
+      <a href="#about">About me<span>A little about who I am</span></a>
+      <a href="#projects">Projects<span>Things I’m working on</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="intro">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="mini-star" aria-hidden="true">✦</span> A personal introduction</div>
+          <h1 id="intro">Hi, I am<br>Nagaraja<br>Hegde<span class="dot">.</span></h1>
+          <p>Engineer <strong>@ Applogic Networks</strong><br>Founder <strong>@ Nomilabs</strong></p>
+          <a class="button" href="#projects">Explore my projects</a>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
+          <span class="spark spark-one" aria-hidden="true">✦</span><span class="spark spark-two" aria-hidden="true">✧</span>
+          <div class="portrait"><img src="portrait.webp" alt="Illustrated man with a small French beard and a green sweater" width="1024" height="1024" fetchpriority="high"></div>
+          <span class="hello-note" aria-hidden="true">hello!</span>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>Scroll to explore</span><span aria-hidden="true" class="scroll-line"></span></div>
+    </section>
+    <section class="story" id="about" aria-labelledby="about-title">
+      <img src="desk.webp" alt="Illustration of an engineer working at a laptop" loading="lazy">
+      <div>
+        <span class="eyebrow"><span class="mini-star" aria-hidden="true">✦</span> About me</span>
+        <h2 id="about-title">Engineer and<br>founder<span class="dot">.</span></h2>
+        <p>I work as an engineer at Applogic Networks. I’m also a founder at Nomilabs.</p>
+      </div>
+    </section>
+    <section class="story" id="projects" aria-labelledby="projects-title">
+      <div>
+        <span class="eyebrow"><span class="mini-star" aria-hidden="true">✦</span> Projects</span>
+        <h2 id="projects-title">AI-based<br>digital ledger<span class="dot">.</span></h2>
+        <p>I’m exploring how AI can help people keep track of financial transactions.</p>
+      </div>
+      <img src="ledger.webp" alt="An open ledger with a pencil, coins and an AI chip" loading="lazy">
+    </section>
+  </main>
+  <footer><div><strong>Thanks for stopping by<span class="dot">.</span></strong><p>See you around the web.</p></div><a class="top-link" href="#home">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>
